@@ -21,11 +21,10 @@
   },
   "exports": "./dist/index.js",
   "devDependencies": {
-    "@biomejs/biome": "2.5.11",
-    "@tinyhttp/app": "^2.5.2",
+    "@biomejs/biome": "2.6.10",
+    "@tinyhttp/app": "^3.0.16",
     "@types/express": "^5.0.6",
     "@types/node": "^18.19.130",
-    "c8": "10.1.2",
     "express": "^5.3.0",
     "supertest-fetch": "^2.0.0",
     "typescript": "^5.9.3"
@@ -35,8 +34,7 @@
   ],
   "scripts": {
     "test": "node --test test.ts",
-    "test:coverage": "c8 --include=src pnpm test",
-    "test:report": "c8 report --reporter=text-lcov > coverage.lcov",
+    "test:coverage": "mkdir -p coverage && node --test --experimental-test-coverage --test-coverage-include=\"src/**\" --test-reporter=spec --test-reporter-destination=stdout --test-reporter=lcov --test-reporter-destination=coverage/lcov.info test.ts",
     "build": "tsc -p tsconfig.build.json",
     "prepublishOnly": "pnpm build && pnpm test",
     "check": "biome check --write"

@@ -695,7 +695,7 @@ describe('Framework integration', { timeout: 500 }, () => {
     app
       .use('/json', json())
       .use('/url', urlencoded())
-      .post((req, res) => {
+      .use((req, res) => {
         res.json(req.body)
       })
 
