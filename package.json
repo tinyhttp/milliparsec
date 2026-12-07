@@ -41,5 +41,5 @@
     "prepublishOnly": "pnpm build && pnpm test",
     "check": "biome check --write"
   },
-  "packageManager": "pnpm@10.11.0"
+  "packageManager": "pnpm@12.15.0"
 }
