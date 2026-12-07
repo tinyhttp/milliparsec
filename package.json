@@ -26,7 +26,7 @@
     "@types/express": "^5.0.6",
     "@types/node": "^18.19.130",
     "c8": "10.1.2",
-    "express": "^5.2.1",
+    "express": "^5.3.0",
     "supertest-fetch": "^2.0.0",
     "typescript": "^5.9.3"
   },
